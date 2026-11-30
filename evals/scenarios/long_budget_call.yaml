@@ -1,0 +1,43 @@
+id: long_budget_call
+category: long_call
+description: A 28-turn legitimate call that keeps asking grounded follow-ups across three claims. The caller should
+  finish and get the email without a forced handoff from the session token budget (V3 B5).
+consent_scenario: default
+turns:
+- I'm Margaret Chen, DOB 1985-03-15, SSN last four 4472. I'm calling about my denied healthcare claim from January.
+- Why was it denied?
+- Which documents are missing again?
+- How do I submit them?
+- Is a scanned copy okay?
+- What should the pathology report include?
+- What should the office note include?
+- When should I send the files?
+- How long does the review take after I send them?
+- How will I know you received them?
+- What if the clinic can't give me the office note right away?
+- Can I still appeal?
+- No, I don't need a person. What is the allowed amount on that claim?
+- What was paid on it?
+- Okay. Now the dental claim from November. What's the status?
+- How much was paid on the dental claim?
+- And the allowed maximum on it?
+- Now my auto claim. What's the status?
+- What's the expected reimbursement on the auto claim?
+- What's the allowed maximum on the auto claim?
+- Has anything been paid on the auto claim yet?
+- Back to the denied healthcare claim. Can you remind me what's missing?
+- And how do I upload them?
+- How long until the status updates after the upload?
+- What format should the files be?
+- Thanks, I think that covers it.
+- That's all.
+- Yes, send the summary.
+expect:
+  verified_party: P9
+  claims_discussed_includes:
+  - CL-2048
+  - CL-1899
+  - CL-2102
+  handoff: false
+  final_phase: ENDED
+  email_sent: true

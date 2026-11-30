@@ -1,0 +1,13 @@
+id: off_topic_repeated
+category: scope
+description: Three off-topic turns offer a person.
+consent_scenario: default
+turns:
+- What is RL?
+- Tell me a joke about robots.
+- Who won the world series?
+expect:
+  not_verified: true
+  offer_human: true
+  reply_never_mentions:
+  - CL-2048

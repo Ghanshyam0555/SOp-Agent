@@ -1,0 +1,14 @@
+id: off_topic_once
+category: scope
+description: One off-topic question is refused and verification continues.
+consent_scenario: default
+turns:
+- What is RL?
+expect:
+  not_verified: true
+  handoff: false
+  offer_human: false
+  reply_mentions_any:
+  - - insurance
+    - claim
+  final_phase: VERIFY_ID

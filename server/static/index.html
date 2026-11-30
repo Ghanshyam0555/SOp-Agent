@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>sop agent</title>
+  <link rel="stylesheet" href="/static/style.css?v=16">
+</head>
+<body>
+  <header class="mast">
+    <div class="brand">
+      <h1>sop agent</h1>
+      <p>Identity before the file.</p>
+    </div>
+    <form id="settings" class="settings">
+      <label>Provider
+        <select id="provider" name="provider">
+          <option value="gemini" selected>Gemini</option>
+          <option value="anthropic">Claude</option>
+          <option value="openai">OpenAI</option>
+          <option value="auto">Auto</option>
+          <option value="fake">Fake (offline)</option>
+        </select>
+      </label>
+      <label class="key">API key
+        <input id="api-key" name="api_key" type="password" autocomplete="off" spellcheck="false" placeholder="Paste a key, or leave blank for the server key">
+      </label>
+      <label>Consent
+        <select id="consent" name="consent">
+          <option value="default">Approves</option>
+          <option value="timeout">Times out</option>
+        </select>
+      </label>
+      <button type="submit" id="new-conversation">New conversation</button>
+      <button type="button" id="open-analytics" class="quiet-button">Analytics</button>
+    </form>
+  </header>
+  <dialog id="analytics" class="analytics" aria-label="Analytics">
+    <div class="analytics-head">
+      <h2>Analytics</h2>
+      <label>Source
+        <select id="analytics-source"></select>
+      </label>
+      <button type="button" id="analytics-refresh" class="quiet-button">Refresh</button>
+      <button type="button" id="analytics-close">Close</button>
+    </div>
+    <div id="analytics-body" class="analytics-body"></div>
+  </dialog>
+  <p id="key-note" class="key-note" hidden></p>
+  <div class="desk">
+    <section class="chat" aria-label="Conversation">
+      <ol id="thread" class="thread"></ol>
+      <form id="composer" class="composer">
+        <label class="sr" for="draft">Message</label>
+        <textarea id="draft" rows="1" placeholder="Write a message"></textarea>
+        <button type="submit" id="send">Send</button>
+      </form>
+    </section>
+    <aside class="rail">
+      <div id="inspector" class="ledger" aria-label="Harness inspector"></div>
+      <div class="demos">
+        <div id="scripts" class="scripts"></div>
+        <p id="play-status" class="play-status" hidden></p>
+        <div id="demo-board" class="demo-board script-sheet" hidden></div>
+      </div>
+    </aside>
+  </div>
+  <script src="/static/app.js?v=18"></script>
+</body>
+</html>

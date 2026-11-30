@@ -1,0 +1,15 @@
+id: photo_ok
+category: case
+description: A photo of the report is answered from the file-format guidance.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. DOB 1985-03-15. Last four 4472.
+- Can I just send a photo of the report?
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  reply_mentions_any:
+  - - photo
+    - PDF
+    - jpg
+  handoff: false

@@ -1,0 +1,14 @@
+id: margaret_progressive
+category: happy_path
+description: Identity fields arrive over several turns, out of order, with small talk.
+consent_scenario: default
+turns:
+- Hi there.
+- My name is Margaret Chen.
+- The last four of my SSN are 4472, and I was born on March 15, 1985.
+- I want to know why my denied healthcare claim from January was denied.
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  not_verified: false
+  handoff: false

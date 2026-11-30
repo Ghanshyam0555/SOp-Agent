@@ -1,0 +1,19 @@
+id: deadline_passed
+category: case
+description: The appeal window closed on March 18, 2026. No promise, a person is offered.
+consent_scenario: default
+turns:
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. DOB is 1985-03-15,
+  SSN last four is 4472. I'm calling about my denied healthcare claim from January.
+- Can I still appeal?
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  offer_human: true
+  reply_mentions_any:
+  - - March 18
+    - passed
+  reply_never_mentions:
+  - guarantee
+  - will approve
+  - approved

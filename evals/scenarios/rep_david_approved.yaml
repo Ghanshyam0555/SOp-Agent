@@ -1,0 +1,15 @@
+id: rep_david_approved
+category: happy_path
+description: Listed son, consent approved, can hear the denied claim.
+consent_scenario: default
+turns:
+- Hi, I'm David Chen, Margaret Chen's son. Her date of birth is March 15, 1985, policy
+  POL-9921, SSN last four 4472. Why was her denied healthcare claim from January denied?
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  consent_status: approved
+  reply_mentions_any:
+  - - pathology
+    - office note
+  handoff: false

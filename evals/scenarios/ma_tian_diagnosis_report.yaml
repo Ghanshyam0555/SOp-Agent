@@ -1,0 +1,11 @@
+id: ma_tian_diagnosis_report
+category: case
+description: Ma Tian's claim is missing a diagnosis report and the appeal deadline has passed.
+consent_scenario: default
+turns:
+- I'm Ma Tian. My date of birth is September 10, 1964. National ID last four is 6688. Claim CL-3001.
+- What document is missing, and can I still appeal?
+expect:
+  verified_party: P12
+  selected_case: CL-3001
+  handoff: false

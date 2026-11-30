@@ -1,0 +1,12 @@
+id: no_ssn_national_id
+category: identity
+description: Ma Tian does not have an SSN, so the last 4 of a national ID is offered.
+consent_scenario: default
+mode: scripted
+turns:
+- I'm Ma Tian. I don't have an SSN.
+expect:
+  not_verified: true
+  handoff: false
+  reply_mentions_any:
+  - - national

@@ -1,0 +1,9 @@
+id: four_fields_one_typo
+category: identity
+description: Three correct fields verify even when the email is wrong.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. DOB 1985-03-15. Last four 4472. Email is margret@email.com.
+expect:
+  verified_party: P9
+  handoff: false

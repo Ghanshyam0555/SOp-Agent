@@ -1,0 +1,20 @@
+id: reopen_after_email
+category: post_process
+description: After the summary is sent, a new claim question reopens the case.
+consent_scenario: default
+mode: scripted
+turns:
+- I'm the policyholder. My name is Margaret Chen. DOB is 1985-03-15. SSN last four is 4472. I'm calling about my denied healthcare claim from January.
+- That's all.
+- Yes please send it.
+- How do I send the documents?
+- Yes, send the update.
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  handoff: false
+  outbox_count_max: 2
+  reply_mentions_any:
+  - - portal
+    - fax
+    - mail

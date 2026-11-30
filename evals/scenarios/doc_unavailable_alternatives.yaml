@@ -1,0 +1,19 @@
+id: doc_unavailable_alternatives
+category: case
+description: A missing office note gets alternatives, then a human review when those
+  are exhausted.
+consent_scenario: default
+turns:
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. DOB is 1985-03-15,
+  SSN last four is 4472. I'm calling about my denied healthcare claim from January.
+- I can't get the office note.
+- I don't have any of those substitutes either.
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  offer_human: true
+  reply_mentions_any:
+  - - clinic
+    - summary
+    - representative
+    - human

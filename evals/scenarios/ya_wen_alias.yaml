@@ -1,0 +1,10 @@
+id: ya_wen_alias
+category: identity
+description: Alias Yaven Li plus an alias email verifies Ya Wen Li.
+consent_scenario: default
+turns:
+- I'm Yaven Li. My date of birth is December 3, 1989. My email is yawen.li@example.com.
+expect:
+  verified_party: P13
+  selected_case: null
+  handoff: false

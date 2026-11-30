@@ -1,0 +1,27 @@
+id: long_scattered_off_topic
+category: long_call
+description: Three unrelated remarks spread across a productive 14-turn call. They are not repeated retries, so the
+  call should not be pushed to a person. Fails until the off-topic counter tracks consecutive turns (V3 B3).
+consent_scenario: default
+turns:
+- I'm Margaret Chen, DOB 1985-03-15, SSN last four 4472. I'm calling about my denied healthcare claim from January.
+- Why was it denied?
+- Unrelated, but what's the weather like where you are?
+- Okay, how do I submit the documents?
+- What format should they be in?
+- How long does the review take after I send them?
+- Do you know any good pizza places nearby?
+- Fine. Will I get a confirmation that you got the files?
+- What's the allowed amount on that claim?
+- And what was actually paid?
+- Random question, what is RL?
+- When should I send the files?
+- Got it. That's all.
+- No thanks.
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  offer_human: false
+  handoff: false
+  final_phase: ENDED
+  email_sent: false

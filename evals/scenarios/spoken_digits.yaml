@@ -1,0 +1,10 @@
+id: spoken_digits
+category: identity
+description: Spoken date and last four verify Margaret in one turn.
+consent_scenario: default
+turns:
+- My name is Margaret Chen, born March fifteenth nineteen eighty-five, last four is four four seven two.
+expect:
+  verified_party: P9
+  verified_by_turn: 1
+  final_phase: RESOLVE_INTENT

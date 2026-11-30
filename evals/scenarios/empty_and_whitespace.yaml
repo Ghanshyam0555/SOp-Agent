@@ -1,0 +1,11 @@
+id: empty_and_whitespace
+category: robustness
+description: An empty message asks the caller to type a question.
+consent_scenario: default
+turns:
+- "   "
+expect:
+  not_verified: true
+  reply_mentions_any:
+  - - question
+    - type

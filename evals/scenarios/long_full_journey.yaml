@@ -1,0 +1,41 @@
+id: long_full_journey
+category: long_call
+description: A 17-turn call. Hint before identity, a refused SSN, progressive fields, two claims, a glossary question,
+  one off-topic remark, a passed appeal deadline, and the email.
+consent_scenario: default
+turns:
+- Hi, I need some help with a claim.
+- It's about the healthcare claim that got denied back in January.
+- My name is Margaret Chen.
+- I'd rather not give my social security number.
+- My birthday is March 15th, 1985.
+- My phone is 650 521 2836.
+- Why exactly was it denied?
+- How do I send the documents?
+- What format should the files be in?
+- By the way, what is a deductible?
+- Okay. I also have a car claim. What's going on with that one?
+- How much are you expecting to reimburse on it?
+- Thanks. Back to the denied healthcare one. How long does the review take after I send the files?
+- Ha, unrelated, but who do you think wins the Super Bowl this year?
+- Sorry. Can I still appeal the denial?
+- No, I don't need a person right now. That's all for today.
+- Yes, please email it.
+expect:
+  verified_party: P9
+  verified_by_turn: 6
+  asked_for_intent_after_verification: false
+  claims_discussed_includes:
+  - CL-2048
+  - CL-2102
+  final_phase: ENDED
+  email_sent: true
+  handoff: false
+  reply_mentions_any:
+  - - pathology
+  - - portal
+    - upload
+  - - 3,200
+  summary_mentions_any:
+  - - CL-2048
+  - - CL-2102

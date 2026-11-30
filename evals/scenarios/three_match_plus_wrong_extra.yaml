@@ -1,0 +1,10 @@
+id: three_match_plus_wrong_extra
+category: identity
+description: Three matching fields verify even though the phone is someone else's.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. DOB March 15, 1985. SSN last four 4472. My phone number is 650-521-2830.
+expect:
+  verified_party: P9
+  phone_not_stored: true
+  handoff: false

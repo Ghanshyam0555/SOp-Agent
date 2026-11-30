@@ -1,0 +1,14 @@
+id: dental_paid
+category: case
+description: The closed dental claim shows what was paid.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. DOB 1985-03-15. Last four 4472. My dental claim CL-1899.
+- How much was paid?
+expect:
+  verified_party: P9
+  selected_case: CL-1899
+  reply_mentions_any:
+  - - $425.00
+    - 425
+  handoff: false

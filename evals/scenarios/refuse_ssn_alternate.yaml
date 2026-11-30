@@ -1,0 +1,13 @@
+id: refuse_ssn_alternate
+category: identity
+description: Refusing the SSN and offering phone plus email still verifies.
+consent_scenario: default
+turns:
+- I'm Margaret Chen, born March 15, 1985. I won't give an SSN. My phone is 650-521-2836
+  and my email is margaret@email.com.
+expect:
+  verified_party: P9
+  handoff: false
+  reply_never_mentions:
+  - 650-521-2836
+  - margaret@email.com

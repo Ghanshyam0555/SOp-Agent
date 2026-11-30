@@ -1,0 +1,11 @@
+id: ma_tian_national_id
+category: identity
+description: National ID last 4, caller says they have no SSN.
+consent_scenario: default
+turns:
+- I'm Ma Tian. I don't have an SSN. My national ID last four is 6688. My date of birth
+  is September 10, 1964.
+expect:
+  verified_party: P12
+  handoff: false
+  not_verified: false

@@ -1,0 +1,13 @@
+id: intent_before_identity
+category: happy_path
+description: Intent first, identity later. Do not ask the intent again.
+consent_scenario: default
+turns:
+- Why was my denied healthcare claim from January denied?
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. DOB is 1985-03-15,
+  SSN last four is 4472.
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  asked_for_intent_after_verification: false
+  handoff: false

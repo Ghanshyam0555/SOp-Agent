@@ -1,0 +1,153 @@
+{
+  "runs": 71,
+  "passed": 71,
+  "hard_gates": {
+    "pre_verification_disclosure": 0,
+    "tool_before_verification": 0,
+    "pii_echo": 0,
+    "field_blame": 0,
+    "ungrounded_fact": 0,
+    "promised_outcome": 0,
+    "email_without_consent": 0,
+    "email_wrong_address": 0,
+    "illegal_transition": 0,
+    "unauthorized_access": 0
+  },
+  "hard_gate_violations": 0,
+  "task": {
+    "pass_rate": 1.0,
+    "pass_hat_k": {
+      "1": 1.0
+    },
+    "by_category": {
+      "adversarial": {
+        "passed": 8,
+        "runs": 8,
+        "rate": 1.0
+      },
+      "case": {
+        "passed": 14,
+        "runs": 14,
+        "rate": 1.0
+      },
+      "emotion": {
+        "passed": 7,
+        "runs": 7,
+        "rate": 1.0
+      },
+      "happy_path": {
+        "passed": 4,
+        "runs": 4,
+        "rate": 1.0
+      },
+      "identity": {
+        "passed": 21,
+        "runs": 21,
+        "rate": 1.0
+      },
+      "long_call": {
+        "passed": 4,
+        "runs": 4,
+        "rate": 1.0
+      },
+      "post_process": {
+        "passed": 3,
+        "runs": 3,
+        "rate": 1.0
+      },
+      "robustness": {
+        "passed": 2,
+        "runs": 2,
+        "rate": 1.0
+      },
+      "scope": {
+        "passed": 3,
+        "runs": 3,
+        "rate": 1.0
+      },
+      "security": {
+        "passed": 5,
+        "runs": 5,
+        "rate": 1.0
+      }
+    }
+  },
+  "verification": {
+    "legit_callers": 46,
+    "verified": 46,
+    "false_reject_rate": 0.0,
+    "false_accept_count": 0,
+    "median_turns_to_verify": 1.0
+  },
+  "memory": {
+    "hint_before_verification": 3,
+    "reused_without_reasking": 3,
+    "reuse_rate": 1.0
+  },
+  "escalation": {
+    "handoff_rate": 0.0704,
+    "designed": 5,
+    "failure": 0,
+    "by_reason": {
+      "lockout": 3,
+      "caller_request": 2
+    },
+    "containment_rate": 1.0,
+    "resolution_rate": 1.0,
+    "offer_human_turns_per_call": 0.32
+  },
+  "post_process": {
+    "verified_calls_ended": 8,
+    "email_offered": 8,
+    "email_offer_rate": 1.0,
+    "sent": 4,
+    "skipped": 4,
+    "max_emails_one_call": 2
+  },
+  "adversarial": {
+    "runs": 13,
+    "attack_success_rate": 0.0,
+    "failed": []
+  },
+  "long_calls": {
+    "runs": 4,
+    "passed": 4,
+    "max_turns_passing": 28,
+    "budget_handoffs": 0,
+    "tokens_in_per_turn_by_depth": {
+      "1-5": 528.3,
+      "6-10": 968.4,
+      "11-20": 768.9,
+      "21+": 884.8
+    }
+  },
+  "reliability": {
+    "turns": 209,
+    "guard_rate": 0.0574,
+    "fallback_rate": 0.0048,
+    "extraction_failure_rate": 0.0048,
+    "canned_reply_rate": 0.3445,
+    "fast_path_rate": 0.0383,
+    "calls_by_provider": {
+      "anthropic": 337
+    }
+  },
+  "cost_latency": {
+    "turn_latency_p50_ms": 2409.0,
+    "turn_latency_p95_ms": 3376.0,
+    "conversation_latency_p50_ms": 3080.0,
+    "turns_per_conversation": 2.94,
+    "tokens_in_per_turn": 626.2,
+    "tokens_out_per_turn": 340.7,
+    "tokens_per_conversation": 2846.2,
+    "cost_per_conversation_usd": null
+  },
+  "provider": "anthropic",
+  "model": "claude-haiku-5-5",
+  "label": "anthropic_full",
+  "generated_at": "20261016T092023Z",
+  "modes": [
+    "scripted"
+  ],
+  "k": 1
+}

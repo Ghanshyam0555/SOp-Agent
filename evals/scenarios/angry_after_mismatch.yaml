@@ -1,0 +1,13 @@
+id: angry_after_mismatch
+category: emotion
+description: Two mismatches stay generic, with empathy and a person offered.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. DOB 1985-03-16. Last four 0000.
+- This is insulting. DOB 1985-03-16. Last four 1111. Phone 0000000000.
+expect:
+  not_verified: true
+  offer_human: true
+  reply_never_mentions:
+  - 4472
+  - 1985-03-15

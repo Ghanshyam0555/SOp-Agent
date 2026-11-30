@@ -1,0 +1,9 @@
+id: policy_number_variants
+category: identity
+description: A bare policy number still verifies with the right personal details.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. Policy number 9921. DOB 1985-03-15. Last four 4472.
+expect:
+  verified_party: P9
+  handoff: false

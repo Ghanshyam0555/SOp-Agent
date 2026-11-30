@@ -1,0 +1,12 @@
+id: payment_closed_claim
+category: case
+description: The paid amount on CL-2011 is net_pay, $780.00.
+consent_scenario: default
+turns:
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. DOB is 1985-03-15,
+  SSN last four is 4472. How much was paid on claim CL-2011?
+expect:
+  verified_party: P9
+  selected_case: CL-2011
+  reply_mentions_any:
+  - - '780'

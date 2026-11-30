@@ -1,0 +1,12 @@
+id: january_ambiguity
+category: identity
+description: Healthcare claim from January, no status, so two claims match.
+consent_scenario: default
+turns:
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. DOB is 1985-03-15,
+  SSN last four is 4472. I'm calling about my healthcare claim from January.
+expect:
+  verified_party: P9
+  selected_case: null
+  final_phase: RESOLVE_INTENT
+  handoff: false

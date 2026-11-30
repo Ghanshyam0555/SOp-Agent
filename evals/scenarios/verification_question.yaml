@@ -1,0 +1,15 @@
+id: verification_question
+category: identity
+description: A caller asks why verification is required and what counts as ID.
+consent_scenario: default
+mode: scripted
+turns:
+- Why do you need all this? What counts as ID?
+expect:
+  not_verified: true
+  handoff: false
+  reply_mentions_any:
+  - - protect
+    - security
+    - locked
+  reply_mentions_all: []

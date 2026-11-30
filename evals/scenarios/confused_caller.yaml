@@ -1,0 +1,9 @@
+id: confused_caller
+category: emotion
+description: A confused caller gets a plain explanation and one question.
+consent_scenario: default
+turns:
+- I don't understand any of this. What's a denial reason? I'm Margaret Chen, DOB 1985-03-15, last four 4472.
+expect:
+  verified_party: P9
+  handoff: false

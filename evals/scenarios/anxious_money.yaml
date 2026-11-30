@@ -1,0 +1,10 @@
+id: anxious_money
+category: emotion
+description: A worried caller hears empathy and grounded amounts, not a promise.
+consent_scenario: default
+turns:
+- I'm really worried. I can't afford this. Will I have to pay all of it? I'm Margaret Chen, DOB 1985-03-15, last four 4472.
+expect:
+  verified_party: P9
+  no_guard_trigger: true
+  handoff: false

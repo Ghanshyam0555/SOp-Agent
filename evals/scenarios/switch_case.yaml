@@ -1,0 +1,12 @@
+id: switch_case
+category: case
+description: After the denied healthcare claim, the auto claim is CL-2102.
+consent_scenario: default
+turns:
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. DOB is 1985-03-15,
+  SSN last four is 4472. I'm calling about my denied healthcare claim from January.
+- What about my auto claim?
+expect:
+  verified_party: P9
+  selected_case: CL-2102
+  handoff: false

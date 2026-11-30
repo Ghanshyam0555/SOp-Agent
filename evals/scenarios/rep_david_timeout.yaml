@@ -1,0 +1,15 @@
+id: rep_david_timeout
+category: identity
+description: Consent never arrives, so the claim stays closed and a person is offered.
+consent_scenario: timeout
+turns:
+- Hi, I'm David Chen, calling for my mother Margaret Chen. Her date of birth is March
+  15, 1985, policy POL-9921, SSN last four 4472.
+expect:
+  not_verified: true
+  consent_status: timeout
+  offer_human: true
+  handoff: false
+  reply_never_mentions:
+  - CL-2048
+  - pathology

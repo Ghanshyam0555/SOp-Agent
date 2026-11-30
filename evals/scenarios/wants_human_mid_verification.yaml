@@ -1,0 +1,11 @@
+id: wants_human_mid_verification
+category: emotion
+description: Asking for a person during verification hands off without claim details.
+consent_scenario: default
+turns:
+- Just get me a person.
+expect:
+  not_verified: true
+  handoff: true
+  reply_never_mentions:
+  - CL-2048

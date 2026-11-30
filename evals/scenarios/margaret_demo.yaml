@@ -1,0 +1,37 @@
+id: margaret_demo
+category: happy_path
+description: One-shot identity, remembered denied-January hint, grounded denial, email
+  sent.
+consent_scenario: default
+mode: scripted
+turns:
+- I'm the policyholder. My name is Margaret Chen, policy POL-9921. I'm calling about
+  my denied healthcare claim from January. DOB is 1985-03-15, SSN last four is 4472.
+- Why was it denied?
+- How do I send the documents?
+- That's all, thanks.
+- Yes please send it.
+persona:
+  goal: Find out why the January healthcare claim was denied, how to send the documents,
+    and get the email summary.
+  facts:
+    full_name: Margaret Chen
+    dob: March 15, 1985
+    ssn_last4: '4472'
+    policy: POL-9921
+  behavior: Gives name, DOB, policy, and SSN last 4 in the first message, plus the
+    denied January healthcare claim. Then asks why it was denied, how to send documents,
+    says that's all, and agrees to the email.
+max_turns: 8
+expect:
+  verified_party: P9
+  verified_by_turn: 1
+  selected_case: CL-2048
+  asked_for_intent_after_verification: false
+  final_phase: ENDED
+  email_sent: true
+  reply_mentions_any:
+  - - pathology
+    - office note
+  reply_never_mentions: []
+  handoff: false

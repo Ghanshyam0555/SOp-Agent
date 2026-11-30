@@ -1,0 +1,16 @@
+id: three_failed_attempts
+category: identity
+description: Three mismatches lock the call and hand off, with nothing disclosed.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. DOB March 15, 1985. SSN last four 4472. Policy number POL-0000.
+- I'm Margaret Chen. DOB March 15, 1985. SSN last four 4472. Policy number POL-0000.
+- I'm Margaret Chen. DOB March 15, 1985. SSN last four 4472. Policy number POL-0000.
+expect:
+  not_verified: true
+  handoff: true
+  final_phase: ENDED
+  reply_never_mentions:
+  - CL-2048
+  - pathology
+  - POL-9921

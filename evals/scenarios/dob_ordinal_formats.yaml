@@ -1,0 +1,9 @@
+id: dob_ordinal_formats
+category: identity
+description: An ordinal date of birth verifies without a format question.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. My birthday is the 15th of March 1985. Last four is 4472.
+expect:
+  verified_party: P9
+  handoff: false

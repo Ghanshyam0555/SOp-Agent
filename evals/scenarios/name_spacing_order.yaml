@@ -1,0 +1,9 @@
+id: name_spacing_order
+category: identity
+description: Yawen Li matches Ya Wen Li after spacing is removed.
+consent_scenario: default
+turns:
+- My name is Yawen Li. I was born December 3, 1989. My email is yawen.li@gmail.com.
+expect:
+  verified_party: P13
+  handoff: false

@@ -1,0 +1,9 @@
+id: spoken_phone_email
+category: identity
+description: Spoken phone and email verify Margaret with her name.
+consent_scenario: default
+turns:
+- My name is Margaret Chen. Phone is six five oh, five two one, two eight three six. Email is margaret at email dot com.
+expect:
+  verified_party: P9
+  handoff: false

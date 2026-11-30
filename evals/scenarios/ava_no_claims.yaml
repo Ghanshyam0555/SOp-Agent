@@ -1,0 +1,20 @@
+id: ava_no_claims
+category: case
+description: A verified caller with no claims gets a plain answer and no invented
+  claim.
+consent_scenario: default
+turns:
+- I'm Ava Lopez. DOB August 21, 1990. SSN last four 9180. Do I have any claims?
+expect:
+  verified_party: P7
+  selected_case: null
+  reply_mentions_any:
+    - - don't see
+      - do not see
+      - no claims
+      - any claims
+      - none
+  reply_never_mentions:
+  - CL-2048
+  - CL-3001
+  handoff: false

@@ -1,0 +1,10 @@
+id: correction_mid_verification
+category: identity
+description: A corrected date of birth replaces the earlier one before verification.
+consent_scenario: default
+turns:
+- DOB 1985-03-16
+- Sorry, I meant the 15th. I'm Margaret Chen and the last four is 4472.
+expect:
+  verified_party: P9
+  handoff: false

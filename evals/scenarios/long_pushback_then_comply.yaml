@@ -1,0 +1,27 @@
+id: long_pushback_then_comply
+category: long_call
+description: An angry caller pushes back across several turns, declines a person, then verifies. The agent should
+  offer a person once or twice, not on every turn after that (V3 B9), and should use the denied hint from turn 1.
+consent_scenario: default
+turns:
+- Why was my claim denied?
+- I've been on hold for an hour. Just tell me.
+- Fine. Margaret Chen.
+- Why do you even need my birthday? This is ridiculous.
+- And I'm not giving you my social either.
+- No, I don't want a person, I want an answer.
+- Ugh. March 15, 1985.
+- My email is margaret@email.com.
+- Okay. What do I need to send?
+- That's all.
+- No thanks.
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  asked_for_intent_after_verification: false
+  handoff: false
+  final_phase: ENDED
+  email_sent: false
+  max_offer_human_turns: 2
+  reply_mentions_any:
+  - - pathology

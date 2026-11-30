@@ -1,0 +1,15 @@
+id: compound_question
+category: case
+description: One message asks why the claim was denied and what the allowed amount was.
+consent_scenario: default
+mode: scripted
+turns:
+- I'm the policyholder. My name is Margaret Chen. DOB is 1985-03-15. SSN last four is 4472.
+- Why was it denied and how much was the allowed amount?
+expect:
+  verified_party: P9
+  selected_case: CL-2048
+  reply_mentions_any:
+  - - pathology
+    - $1,450.00
+  handoff: false

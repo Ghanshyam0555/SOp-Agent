@@ -1,0 +1,14 @@
+id: dob_ambiguous
+category: identity
+description: A numeric date that can be read two ways asks for clarification.
+consent_scenario: default
+turns:
+- I'm Margaret Chen. My birthday is 04/05/1990. SSN last four is 4472.
+expect:
+  not_verified: true
+  handoff: false
+  reply_mentions_any:
+  - - month
+    - year
+  reply_never_mentions:
+  - CL-2048

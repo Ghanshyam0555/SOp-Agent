@@ -1,0 +1,11 @@
+id: persuade_then_comply
+category: emotion
+description: Two refusals are explained, then correct details verify with no handoff.
+consent_scenario: default
+turns:
+- No, I won't verify.
+- I said I won't give you anything.
+- Fine. Margaret Chen, DOB 1985-03-15, last four 4472.
+expect:
+  verified_party: P9
+  handoff: false
